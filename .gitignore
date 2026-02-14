@@ -1,0 +1,37 @@
+# 编译输出
+*.o
+*.a
+*.so
+*.elf
+build/
+dist/
+*.out
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志和临时文件
+*.log
+*.tmp
+*.bak
+
+# 依赖和缓存
+node_modules/
+__pycache__/
+*.pyc
+.cmake_cache
+
+# 编译器生成
+*.dep
+*.map
+
+# 其他
+guide.md
