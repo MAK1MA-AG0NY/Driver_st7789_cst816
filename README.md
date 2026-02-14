@@ -12,7 +12,7 @@
 - [cst816d数据手册](https://files.waveshare.com/wiki/common/CST816D_datasheet_En_V1.3.pdf)
 - [LVGL官方文档](https://docs.lvgl.io/) / [LVGL韦东山文档](https://lvgl.100ask.net/master/index.html)
 - [FreeRTOS中文文档](https://www.freertos.org/zh-cn-cmn-s/Documentation/00-Overview)
-- [milkvduo开发板资料](https://www.milkv-duo.com/)
+- [milkvduo开发板资料](https://milkv.io/zh/docs/duo/getting-started/duo)
 
 ## 项目结构
 ```.
