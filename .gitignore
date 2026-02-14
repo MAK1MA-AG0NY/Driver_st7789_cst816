@@ -34,4 +34,4 @@ __pycache__/
 *.map
 
 # 其他
-guide.md
+gpt_guide/
